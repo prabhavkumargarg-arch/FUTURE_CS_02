@@ -1,0 +1,36 @@
+Return-Path: <accounts@globex-supplies.biz>
+Received: from unknown (HELO user-pc) ([198.51.100.77])
+	by mx.acmecorp.com with SMTP id 5D3E6A1188
+	for <priya.nair@acmecorp.com>; Fri, 04 Dec 2026 16:05:51 +0530
+Authentication-Results: mx.acmecorp.com;
+	spf=fail smtp.mailfrom=globex-supplies.biz;
+	dkim=none;
+	dmarc=none header.from=globex-supplies.biz
+From: "Accounts Payable" <accounts@globex-supplies.biz>
+To: priya.nair@acmecorp.com
+Subject: RE: Overdue Invoice #INV-8841 - Final Notice
+Date: Fri, 04 Dec 2026 16:05:48 +0530
+Message-ID: <inv8841.20261204@user-pc>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY42"
+
+--BOUNDARY42
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+Please find attached the overdue invoice. Payment is 30 days late and
+legal action will begin if not cleared by end of day.
+
+Open the attached file and enable content to view the invoice.
+
+Regards,
+Accounts Payable
+
+--BOUNDARY42
+Content-Type: application/octet-stream; name="Invoice_INV-8841.pdf.html"
+Content-Disposition: attachment; filename="Invoice_INV-8841.pdf.html"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHk+U2FtcGxlIGF0dGFjaG1lbnQgLSBkZWZhbmdlZDwvYm9keT48L2h0bWw+
+--BOUNDARY42--

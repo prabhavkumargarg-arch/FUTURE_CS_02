@@ -1,0 +1,23 @@
+Return-Path: <orders@bookhaven.in>
+Received: from mail-out.bookhaven.in (mail-out.bookhaven.in [192.0.2.25])
+	by mx.recipient-mail.com with ESMTPS id 6E44C10077
+	for <rahul.sharma@recipient-mail.com>; Mon, 07 Dec 2026 14:02:33 +0530
+Authentication-Results: mx.recipient-mail.com;
+	spf=pass smtp.mailfrom=bookhaven.in;
+	dkim=pass header.d=bookhaven.in;
+	dmarc=pass header.from=bookhaven.in
+From: "BookHaven" <orders@bookhaven.in>
+To: rahul.sharma@recipient-mail.com
+Subject: Your BookHaven order #BH-202612-5521 has shipped
+Date: Mon, 07 Dec 2026 14:02:30 +0530
+Message-ID: <order-5521.shipped@bookhaven.in>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html><body>
+<p>Hi Rahul,</p>
+<p>Good news - your order <b>#BH-202612-5521</b> (2 items) has shipped and should arrive by 10 December.</p>
+<p>You can track it any time from your account: <a href="hxxps://www.bookhaven[.]in/account/orders/BH-202612-5521">www.bookhaven.in/account/orders</a></p>
+<p>We will never ask for your password, OTP or card details by email.</p>
+<p>Thanks for shopping with us,<br>BookHaven Customer Support</p>
+</body></html>

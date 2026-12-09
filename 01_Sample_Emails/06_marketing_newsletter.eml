@@ -1,0 +1,24 @@
+Return-Path: <bounce-7781@mailer.dealzone-offers.com>
+Received: from mailer.dealzone-offers.com ([203.0.113.90])
+	by mx.recipient-mail.com with ESMTP id 7A21B90011
+	for <rahul.sharma@recipient-mail.com>; Sat, 05 Dec 2026 07:30:02 +0530
+Authentication-Results: mx.recipient-mail.com;
+	spf=softfail smtp.mailfrom=mailer.dealzone-offers.com;
+	dkim=pass header.d=dealzone-offers.com;
+	dmarc=none header.from=dealzone-offers.com
+From: "DealZone Offers" <offers@dealzone-offers.com>
+To: rahul.sharma@recipient-mail.com
+Subject: You have been selected! 90% OFF headphones - today only
+Date: Sat, 05 Dec 2026 07:30:00 +0530
+Message-ID: <nl-7781@mailer.dealzone-offers.com>
+List-Unsubscribe: <hxxps://dealzone-offers[.]com/unsubscribe?u=7781>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html><body>
+<p>Hi there,</p>
+<p>Congratulations, you have been selected for an exclusive deal: <b>90% off</b> premium wireless headphones.</p>
+<p>Offer ends at midnight.</p>
+<p><a href="hxxps://dealzone-offers[.]com/deals/headphones?utm=nl7781">Shop the Deal</a></p>
+<p><a href="hxxps://dealzone-offers[.]com/unsubscribe?u=7781">Unsubscribe</a></p>
+</body></html>

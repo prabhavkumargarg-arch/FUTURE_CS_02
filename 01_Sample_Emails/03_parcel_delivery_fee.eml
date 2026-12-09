@@ -1,0 +1,23 @@
+Return-Path: <info@swlftparcel-delivery.top>
+Received: from vps-2291.hosting-example.net ([203.0.113.198])
+	by mx.recipient-mail.com with ESMTP id 3C91AA0021
+	for <rahul.sharma@recipient-mail.com>; Wed, 02 Dec 2026 18:40:12 +0530
+Authentication-Results: mx.recipient-mail.com;
+	spf=softfail smtp.mailfrom=swlftparcel-delivery.top;
+	dkim=none;
+	dmarc=none header.from=swlftparcel-delivery.top
+From: "SwiftParcel" <info@swlftparcel-delivery.top>
+To: rahul.sharma@recipient-mail.com
+Subject: Your parcel is on hold - unpaid customs fee Rs. 49
+Date: Wed, 02 Dec 2026 18:40:09 +0530
+Message-ID: <c0ffee12@vps-2291.hosting-example.net>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html><body>
+<p>Dear Customer,</p>
+<p>Your package <b>SP-IN-4471920</b> could not be delivered because a customs fee of <b>Rs. 49</b> is unpaid.</p>
+<p>Pay now to reschedule delivery. Parcels not claimed within <b>48 hours</b> will be returned to sender.</p>
+<p><a href="hxxps://bit[.]ly/3xParcelPay">Pay Rs. 49 and Reschedule</a></p>
+<p>SwiftParcel Customer Care</p>
+</body></html>

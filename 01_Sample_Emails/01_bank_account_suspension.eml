@@ -1,0 +1,25 @@
+Return-Path: <bounce@nimbusbank-alerts.co>
+Received: from mail.nimbusbank-alerts.co (unknown [203.0.113.45])
+	by mx.recipient-mail.com with ESMTP id 8F2A1C0034
+	for <rahul.sharma@recipient-mail.com>; Mon, 30 Nov 2026 02:14:09 +0530
+Authentication-Results: mx.recipient-mail.com;
+	spf=fail (domain of nimbusbank.com does not designate 203.0.113.45 as permitted sender) smtp.mailfrom=nimbusbank-alerts.co;
+	dkim=none (message not signed);
+	dmarc=fail (p=reject) header.from=nimbusbank.com
+From: "Nimbus Bank Security" <security@nimbusbank.com>
+Reply-To: verify-team@nimbusbank-alerts.co
+To: rahul.sharma@recipient-mail.com
+Subject: URGENT: Your account will be suspended within 24 hours
+Date: Mon, 30 Nov 2026 02:14:05 +0530
+Message-ID: <20261130021405.77231@mail.nimbusbank-alerts.co>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html><body>
+<p>Dear Valued Customer,</p>
+<p>We detected <b>unusual login activity</b> on your Nimbus Bank account. For your protection your account has been temporarily limited.</p>
+<p>You must verify your identity within <b>24 hours</b> or your account will be permanently suspended and all pending transactions cancelled.</p>
+<p><a href="hxxps://nimbusbank-secure-verify[.]xyz/login.php?id=88213">https://www.nimbusbank.com/verify</a></p>
+<p>Please keep your Debit Card number, PIN and OTP ready to complete verification.</p>
+<p>Regards,<br>Nimbus Bank Security Team</p>
+</body></html>

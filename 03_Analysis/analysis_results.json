@@ -1,0 +1,388 @@
+[
+  {
+    "file": "01_bank_account_suspension.eml",
+    "subject": "URGENT: Your account will be suspended within 24 hours",
+    "from": "Nimbus Bank Security <security@nimbusbank.com>",
+    "reply_to": "verify-team@nimbusbank-alerts.co",
+    "return_path": "<bounce@nimbusbank-alerts.co>",
+    "auth": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "links": [
+      {
+        "href": "hxxps://nimbusbank-secure-verify[.]xyz/login[.]php?id=88213",
+        "text": "https://www.nimbusbank.com/verify",
+        "host": "nimbusbank-secure-verify.xyz"
+      }
+    ],
+    "attachments": [],
+    "findings": [
+      {
+        "points": 3,
+        "category": "Authentication",
+        "detail": "SPF FAIL - sending server is not authorised for this domain"
+      },
+      {
+        "points": 1,
+        "category": "Authentication",
+        "detail": "DKIM NONE - message is not digitally signed"
+      },
+      {
+        "points": 3,
+        "category": "Authentication",
+        "detail": "DMARC FAIL - the visible From domain is spoofed"
+      },
+      {
+        "points": 2,
+        "category": "Sender identity",
+        "detail": "Reply-To (nimbusbank-alerts.co) differs from From (nimbusbank.com) - replies go to the attacker"
+      },
+      {
+        "points": 2,
+        "category": "Sender identity",
+        "detail": "Return-Path (nimbusbank-alerts.co) differs from From (nimbusbank.com)"
+      },
+      {
+        "points": 3,
+        "category": "Look-alike domain",
+        "detail": "nimbusbank-alerts.co imitates the real domain nimbusbank.com"
+      },
+      {
+        "points": 3,
+        "category": "Urgency / pressure",
+        "detail": "Pressure language: \"24 hours\", \"permanently\", \"suspend\", \"urgent\", \"within 24 hours\""
+      },
+      {
+        "points": 3,
+        "category": "Sensitive request",
+        "detail": "Asks for / leads to sensitive data or actions: card number, debit card, otp, pin"
+      },
+      {
+        "points": 1,
+        "category": "Generic greeting",
+        "detail": "Impersonal greeting: \"dear valued customer,\""
+      },
+      {
+        "points": 3,
+        "category": "Deceptive link",
+        "detail": "Link text shows \"www.nimbusbank.com\" but really goes to nimbusbank-secure-verify.xyz"
+      },
+      {
+        "points": 1,
+        "category": "Risky domain",
+        "detail": "Link uses a high-abuse top-level domain (.xyz)"
+      },
+      {
+        "points": 2,
+        "category": "Look-alike link",
+        "detail": "Link domain nimbusbank-secure-verify.xyz imitates nimbusbank.com"
+      }
+    ],
+    "score": 27,
+    "verdict": "PHISHING"
+  },
+  {
+    "file": "02_it_password_expiry.eml",
+    "subject": "Action Required: Your password expires today",
+    "from": "IT Helpdesk <noreply@acmecorp-helpdesk.net>",
+    "reply_to": "",
+    "return_path": "<noreply@acmecorp-helpdesk.net>",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "none"
+    },
+    "links": [
+      {
+        "href": "hxxps://acmecorp-helpdesk[.]net/owa/keep-password",
+        "text": "Keep My Current Password",
+        "host": "acmecorp-helpdesk.net"
+      }
+    ],
+    "attachments": [],
+    "findings": [
+      {
+        "points": 3,
+        "category": "Look-alike domain",
+        "detail": "acmecorp-helpdesk.net imitates the real domain acmecorp.com"
+      },
+      {
+        "points": 3,
+        "category": "Urgency / pressure",
+        "detail": "Pressure language: \"expires today\", \"immediate\", \"lockout\""
+      },
+      {
+        "points": 3,
+        "category": "Sensitive request",
+        "detail": "Asks for / leads to sensitive data or actions: password"
+      }
+    ],
+    "score": 9,
+    "verdict": "PHISHING"
+  },
+  {
+    "file": "03_parcel_delivery_fee.eml",
+    "subject": "Your parcel is on hold - unpaid customs fee Rs. 49",
+    "from": "SwiftParcel <info@swlftparcel-delivery.top>",
+    "reply_to": "",
+    "return_path": "<info@swlftparcel-delivery.top>",
+    "auth": {
+      "spf": "softfail",
+      "dkim": "none",
+      "dmarc": "none"
+    },
+    "links": [
+      {
+        "href": "hxxps://bit[.]ly/3xParcelPay",
+        "text": "Pay Rs. 49 and Reschedule",
+        "host": "bit.ly"
+      }
+    ],
+    "attachments": [],
+    "findings": [
+      {
+        "points": 1,
+        "category": "Authentication",
+        "detail": "SPF SOFTFAIL - sender not clearly authorised"
+      },
+      {
+        "points": 1,
+        "category": "Authentication",
+        "detail": "DKIM NONE - message is not digitally signed"
+      },
+      {
+        "points": 3,
+        "category": "Look-alike domain",
+        "detail": "swlftparcel-delivery.top imitates the real domain swiftparcel.com"
+      },
+      {
+        "points": 1,
+        "category": "Urgency / pressure",
+        "detail": "Pressure language: \"48 hours\""
+      },
+      {
+        "points": 1,
+        "category": "Generic greeting",
+        "detail": "Impersonal greeting: \"dear customer,\""
+      },
+      {
+        "points": 2,
+        "category": "Hidden destination",
+        "detail": "URL shortener (bit.ly) hides the real website"
+      }
+    ],
+    "score": 9,
+    "verdict": "PHISHING"
+  },
+  {
+    "file": "04_ceo_gift_card_request.eml",
+    "subject": "Quick favour - confidential",
+    "from": "\"Vikram Mehta (CEO)\" <md.vikram.acmecorp@gmail.com>",
+    "reply_to": "vikram.mehta.ceo@outlook-mail.co",
+    "return_path": "<md.vikram.acmecorp@gmail.com>",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "links": [],
+    "attachments": [],
+    "findings": [
+      {
+        "points": 2,
+        "category": "Sender identity",
+        "detail": "Reply-To (outlook-mail.co) differs from From (gmail.com) - replies go to the attacker"
+      },
+      {
+        "points": 3,
+        "category": "Impersonation",
+        "detail": "Executive/authority name 'Vikram Mehta (CEO)' sent from a free webmail account (gmail.com)"
+      },
+      {
+        "points": 1,
+        "category": "Urgency / pressure",
+        "detail": "Pressure language: \"as soon as possible\""
+      },
+      {
+        "points": 3,
+        "category": "Sensitive request",
+        "detail": "Asks for / leads to sensitive data or actions: gift cards"
+      },
+      {
+        "points": 2,
+        "category": "Secrecy / bypass process",
+        "detail": "Asks to keep it secret or avoid verification: confidential, cannot take calls, keep this confidential, surprise"
+      }
+    ],
+    "score": 11,
+    "verdict": "PHISHING"
+  },
+  {
+    "file": "05_invoice_attachment.eml",
+    "subject": "RE: Overdue Invoice #INV-8841 - Final Notice",
+    "from": "Accounts Payable <accounts@globex-supplies.biz>",
+    "reply_to": "",
+    "return_path": "<accounts@globex-supplies.biz>",
+    "auth": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "none"
+    },
+    "links": [],
+    "attachments": [
+      "Invoice_INV-8841.pdf.html"
+    ],
+    "findings": [
+      {
+        "points": 3,
+        "category": "Authentication",
+        "detail": "SPF FAIL - sending server is not authorised for this domain"
+      },
+      {
+        "points": 1,
+        "category": "Authentication",
+        "detail": "DKIM NONE - message is not digitally signed"
+      },
+      {
+        "points": 1,
+        "category": "Infrastructure",
+        "detail": "Sent from an unidentified host (HELO from a personal PC)"
+      },
+      {
+        "points": 2,
+        "category": "Urgency / pressure",
+        "detail": "Pressure language: \"final notice\", \"legal action\""
+      },
+      {
+        "points": 3,
+        "category": "Sensitive request",
+        "detail": "Asks for / leads to sensitive data or actions: enable content"
+      },
+      {
+        "points": 1,
+        "category": "Generic greeting",
+        "detail": "Impersonal greeting: \"hello,\""
+      },
+      {
+        "points": 3,
+        "category": "Dangerous attachment",
+        "detail": "Double extension 'Invoice_INV-8841.pdf.html' disguises the real file type (.html)"
+      }
+    ],
+    "score": 14,
+    "verdict": "PHISHING"
+  },
+  {
+    "file": "06_marketing_newsletter.eml",
+    "subject": "You have been selected! 90% OFF headphones - today only",
+    "from": "DealZone Offers <offers@dealzone-offers.com>",
+    "reply_to": "",
+    "return_path": "<bounce-7781@mailer.dealzone-offers.com>",
+    "auth": {
+      "spf": "softfail",
+      "dkim": "pass",
+      "dmarc": "none"
+    },
+    "links": [
+      {
+        "href": "hxxps://dealzone-offers[.]com/deals/headphones?utm=nl7781",
+        "text": "Shop the Deal",
+        "host": "dealzone-offers.com"
+      },
+      {
+        "href": "hxxps://dealzone-offers[.]com/unsubscribe?u=7781",
+        "text": "Unsubscribe",
+        "host": "dealzone-offers.com"
+      }
+    ],
+    "attachments": [],
+    "findings": [
+      {
+        "points": 1,
+        "category": "Authentication",
+        "detail": "SPF SOFTFAIL - sender not clearly authorised"
+      },
+      {
+        "points": 2,
+        "category": "Urgency / pressure",
+        "detail": "Pressure language: \"ends at midnight\", \"today only\""
+      },
+      {
+        "points": 1,
+        "category": "Generic greeting",
+        "detail": "Impersonal greeting: \"hi there,\""
+      },
+      {
+        "points": 1,
+        "category": "Too good to be true",
+        "detail": "Prize / unrealistic offer wording"
+      }
+    ],
+    "score": 5,
+    "verdict": "SUSPICIOUS"
+  },
+  {
+    "file": "07_shared_document_notice.eml",
+    "subject": "A document has been shared with you: Q4_Salary_Revision.xlsx",
+    "from": "DocShare <notify@docshare-files.com>",
+    "reply_to": "",
+    "return_path": "<notify@docshare-files.com>",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "links": [
+      {
+        "href": "hxxps://docshare-files[.]com/s/55120",
+        "text": "Open Document",
+        "host": "docshare-files.com"
+      }
+    ],
+    "attachments": [],
+    "findings": [
+      {
+        "points": 1,
+        "category": "Generic greeting",
+        "detail": "Impersonal greeting: \"hello,\""
+      },
+      {
+        "points": 2,
+        "category": "Untrusted sharer",
+        "detail": "Document shared by an unknown external free-mail account"
+      },
+      {
+        "points": 1,
+        "category": "Curiosity lure",
+        "detail": "Subject uses a salary/HR topic to provoke curiosity"
+      }
+    ],
+    "score": 4,
+    "verdict": "SUSPICIOUS"
+  },
+  {
+    "file": "08_legit_order_confirmation.eml",
+    "subject": "Your BookHaven order #BH-202612-5521 has shipped",
+    "from": "BookHaven <orders@bookhaven.in>",
+    "reply_to": "",
+    "return_path": "<orders@bookhaven.in>",
+    "auth": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "links": [
+      {
+        "href": "hxxps://www[.]bookhaven[.]in/account/orders/BH-202612-5521",
+        "text": "www.bookhaven.in/account/orders",
+        "host": "www.bookhaven.in"
+      }
+    ],
+    "attachments": [],
+    "findings": [],
+    "score": 0,
+    "verdict": "SAFE"
+  }
+]
